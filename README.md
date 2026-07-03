@@ -47,7 +47,7 @@ func main() {
 | 平台 | JRE 版本 | 压缩体积 | 解压体积 |
 |------|---------|---------|---------|
 | darwin/arm64 | Temurin 25.0.3+9 | 54MB | 182MB |
-| darwin/amd64 | ⏳ 待添加 | — | — |
+| darwin/amd64 | Temurin 25.0.3+9 | 40MB | ~180MB |
 | windows/amd64 | Temurin 25.0.3+9 | 56MB | ~180MB |
 
 ## API 参考
